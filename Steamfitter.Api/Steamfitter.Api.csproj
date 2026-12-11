@@ -29,7 +29,7 @@
 
 
     <PackageReference Include="Microsoft.CodeAnalysis.Common" Version="5.0.0" />
-    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.1.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="11.0.0" />
     <PackageReference Include="Swashbuckle.AspNetCore.Annotations" Version="10.1.0" />
     <PackageReference Include="Player.Api.Client" Version="3.4.3" />
     <PackageReference Include="Player.Vm.Api.Client" Version="2.1.0" />
